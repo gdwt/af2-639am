@@ -1,0 +1,97 @@
+{
+   "extDescription": {
+      "description": "Mô tả ngắn về tiện ích.",
+      "message": "Tự động hóa quy trình tạo video hàng loạt trên Google Flow AI. Hỗ trợ các mô hình mới nhất như VEO. Tiết kiệm thời gian và tăng tốc sáng tạo!"
+   },
+   "extName": {
+      "description": "Tên của tiện ích.",
+      "message": "Auto Flow - Auto Veo & Nano Banana Pro"
+   },
+   "filename_preview_label": {
+      "message": "Ví dụ:"
+   },
+   "filename_style_label": {
+      "message": "Kiểu tên file:"
+   },
+   "filename_style_option_custom_template": {
+      "message": "Mẫu tùy chỉnh"
+   },
+   "filename_style_option_detailed": {
+      "message": "Chi tiết (mặc định)"
+   },
+   "filename_style_option_prompt_prefix": {
+      "message": "Tiền tố prompt"
+   },
+   "filename_template_date_label": {
+      "message": "Ngày trong mẫu:"
+   },
+   "filename_template_date_yymmdd_hhmm": {
+      "message": "yymmdd_hhmm"
+   },
+   "filename_template_date_yyyymmdd": {
+      "message": "yyyymmdd"
+   },
+   "filename_template_help": {
+      "message": "Dùng biến và tùy chọn bên dưới để định dạng tên file tùy chỉnh."
+   },
+   "filename_template_index_label": {
+      "message": "Chỉ số mẫu:"
+   },
+   "filename_template_option_none": {
+      "message": "không"
+   },
+   "filename_template_prefix_label": {
+      "message": "Tiền tố mẫu:"
+   },
+   "filename_template_prefix_placeholder": {
+      "message": "Tiền tố tùy chọn"
+   },
+   "filename_template_prompt_part_first_3_words": {
+      "message": "3_từ_đầu"
+   },
+   "filename_template_prompt_part_first_word": {
+      "message": "từ_đầu"
+   },
+   "filename_template_prompt_part_label": {
+      "message": "Phần prompt trong mẫu:"
+   },
+   "filename_template_prompt_part_slug_8": {
+      "message": "slug_8"
+   },
+   "filename_template_separator_label": {
+      "message": "Ký tự ngăn cách:"
+   },
+   "filename_template_suffix_label": {
+      "message": "Hậu tố mẫu:"
+   },
+   "filename_template_suffix_rand4": {
+      "message": "rand4"
+   },
+   "filename_template_suffix_rand8": {
+      "message": "rand8"
+   },
+   "live_run_elapsed_short": {
+      "message": "Thời gian {time}"
+   },
+   "live_status_last_update_ago": {
+      "message": "Cập nhật trạng thái {seconds} giây trước"
+   },
+   "report_export_button_label": {
+      "message": "Xuất báo cáo"
+   },
+   "report_export_button_title": {
+      "message": "Xuất báo cáo debug để gửi hỗ trợ"
+   },
+   "report_export_done": {
+      "message": "Đã xuất!"
+   },
+   "report_export_error": {
+      "message": "Lỗi"
+   },
+   "report_export_gathering": {
+      "message": "Đang thu thập..."
+   },
+   "report_export_timed_out": {
+      "message": "Hết thời gian chờ"
+   }
+}
